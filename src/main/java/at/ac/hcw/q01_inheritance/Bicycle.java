@@ -13,6 +13,7 @@ public class Bicycle extends Vehicle {
 
     @Override
     public String driveType() {
+        int mynum = 0;
         return "muscle power";
     }
 
