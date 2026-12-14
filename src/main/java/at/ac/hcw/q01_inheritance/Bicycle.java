@@ -5,6 +5,7 @@ public class Bicycle extends Vehicle {
 
     private int test;
     public String irgendwas;
+    private double myDouble;
 
     public Bicycle(String brand) {
         super(brand);
