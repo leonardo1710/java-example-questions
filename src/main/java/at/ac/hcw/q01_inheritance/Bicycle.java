@@ -4,7 +4,8 @@ package at.ac.hcw.q01_inheritance;
 public class Bicycle extends Vehicle {
 
     private int test;
-    
+    public String irgendwas;
+
     public Bicycle(String brand) {
         super(brand);
     }
