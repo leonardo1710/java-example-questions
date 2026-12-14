@@ -2,8 +2,6 @@ package at.ac.hcw.q01_inheritance;
 
 /** Hierarchical inheritance: Bicycle and Car both extend Vehicle. */
 public class Bicycle extends Vehicle {
-
-    private int test;
     
     public Bicycle(String brand) {
         super(brand);
