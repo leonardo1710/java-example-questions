@@ -1,0 +1,16 @@
+package at.ac.hcw.q01_inheritance;
+
+/** Hierarchical inheritance: Bicycle and Car both extend Vehicle. */
+public class Bicycle extends Vehicle {
+
+    public Bicycle(String brand) {
+        super(brand);
+    }
+
+    @Override
+    public String driveType() {
+        return "muscle power";
+    }
+
+    // describe() is NOT overridden -> the version from Vehicle is used
+}
